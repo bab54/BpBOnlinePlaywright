@@ -1,0 +1,4 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","6077","Valid login","webkit","Thu Aug 14 09:06:54 BST 2025","passed","Thu Aug 14 09:07:00 BST 2025","Login","tests\features\login.feature.spec.js","",""
+"","10554","Valid login","chromium","Thu Aug 14 09:06:54 BST 2025","passed","Thu Aug 14 09:07:04 BST 2025","Login","tests\features\login.feature.spec.js","",""
+"","6093","Valid login","firefox","Thu Aug 14 09:06:54 BST 2025","passed","Thu Aug 14 09:07:00 BST 2025","Login","tests\features\login.feature.spec.js","",""
